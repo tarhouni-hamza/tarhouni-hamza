@@ -1,4 +1,5 @@
 # 💫 About Me:
+https://personal-portfolio-uni.vercel.app/
 I’m a Computer Engineering learner and builder interested in understanding technology from the code to the hardware.<br><br>Areas I’m Exploring:<br><br>💻 Software Engineering & Computer Science<br>📊 Data Analysis & Machine Learning<br>🤖 AI & Intelligent Systems<br>🛡️ Cybersecurity & Ethical Hacking<br>🐧 Linux, Kali Linux & Systems<br>☁️ Cloud & DevOps<br>⚙️ Computer Architecture & Hardware<br>🔧 Electronics & Practical Engineering<br><br>🧠 How I Learn:<br><br>I learn by building, experimenting, breaking things, and understanding how they work under the hood.<br><br>I prefer practical projects over simply following tutorials  turning concepts into systems, tools, experiments, and real-world solutions.<br><br>🛠️ What You’ll Find Here<br>Real-world engineering projects<br>Data & AI experiments<br>Cybersecurity and Linux labs<br>Hardware & systems projects<br>Technical experiments and prototypes<br>Learning projects and implementations<br>Documentation of what I’m building and learning<br><br>🚀 My Philosophy<br>Build. Learn. Reverse-engineer. Solve.<br>
 
 
