@@ -1,8 +1,8 @@
 # Hamza Tarhouni
 
-### Software Engineer in Progress · Builder · Problem Solver
+###  Engineer in Progress · Builder · Problem Solver
 
-I’m Hamza, a self-driven developer from Tunisia with a strong interest in understanding how technology works — from software and data to systems and hardware.
+I’m Hamza, a self-driven engineer from Tunisia with a strong interest in understanding how technology works — from software and data to systems and hardware.
 
 I enjoy turning ideas into working products, exploring unfamiliar technologies, and solving problems through practical engineering.
 
@@ -73,7 +73,7 @@ I value clear documentation, practical problem-solving, and learning by building
 
 ## Connect
 
-- **LinkedIn:** [Hamza Tarhouni](https://www.linkedin.com/)
+- **LinkedIn:** [Hamza Tarhouni](https://www.linkedin.com/in/tarhounihamza/)
 - **GitHub:** [@tarhouni-hamza](https://github.com/tarhouni-hamza)
 
 ---
