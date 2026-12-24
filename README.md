@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 I’m an aspiring computer scientist and computer engineer who builds to understand technology, from the code down to the hardware.<br><br>Areas I’m Exploring:<br><br>💻 Software Engineering & Computer Science<br>📊 Data Analysis & Machine Learning<br>🤖 AI & Intelligent Systems<br>🛡️ Cybersecurity & Ethical Hacking<br>🐧 Linux, Kali Linux & Systems<br>☁️ Cloud & DevOps<br>⚙️ Computer Architecture & Hardware<br>🔧 Electronics & Practical Engineering<br><br>🧠 How I Learn:<br><br>I learn by building, experimenting, breaking things and finding out how they work under the hood. I turn concepts into working systems, tools and experiments.<br><br>🚀 My Philosophy<br>Build. Learn. Reverse-engineer. Solve.<br>
  
 ## 📌 Featured Project:
@@ -13,7 +13,8 @@ I’m an aspiring computer scientist and computer engineer who builds to underst
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=tarhouni-hamza&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=tarhouni-hamza&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=tarhouni-hamza&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tarhouni-hamza&theme=github_dark)<br/>
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tarhouni-hamza&theme=github_dark)
  
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=tarhouni-hamza&theme=radical&no-frame=false&no-bg=true&margin-w=4)
@@ -26,4 +27,3 @@ I’m an aspiring computer scientist and computer engineer who builds to underst
  
 ---
 [![](https://komarev.com/ghpvc/?username=tarhouni-hamza&icon=0&color=0)](https://visitcount.itsvg.in)
- 
